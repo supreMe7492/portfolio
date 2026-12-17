@@ -54,8 +54,6 @@ export default function Contact() {
           <a href="#top" className="hover:text-blue-700 transition-colors">
             BACK TO TOP ↑
           </a>
-
-          <span>DESIGNED & BUILT BY SUPRIME.</span>
         </div>
       </div>
     </footer>
