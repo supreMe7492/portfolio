@@ -1,4 +1,4 @@
-const email = "your-email@example.com";
+const email = "supremeraut94@gmail.com";
 
 export default function Contact() {
   return (
